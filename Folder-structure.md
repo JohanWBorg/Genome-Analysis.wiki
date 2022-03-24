@@ -3,20 +3,33 @@ Here is the general folder structure representing the entire repository. This wi
 
 
 Genome-analysis (Project folder)
+
 └───Code
 
 └───data
 
 │    README.txt
+
 │    meta
+
 │    raw_external
+
 │    raw_internal
+
 └───intermediate
+
 └───logs
+
 └───notebooks
+
 └───results
+
 │    README.txt
+
 │    figures
+
 │    reports
+
 │    tables
+
 └───scratch
