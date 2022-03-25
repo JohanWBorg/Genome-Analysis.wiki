@@ -1,27 +1,16 @@
 \#!/bin/bash -l
 
-\#SBATCH -A uppmax2022-2-10
-
-\#SBATCH -p core
-
-\#SBATCH -n 4
-
-\#SBATCH -t HH:MM:SS
-
-\#SBATCH --mem 50GB
-
-\#SBATCH -J batch_job
-
-\#SBATCH -o batch_job.output 
-
-\#SBATCH -e batch_job.output 
-
-\#SBATCH --mail-user email adress
-
-\#SBATCH --mail-type=END,FAIL
-
+\#SBATCH -A uppmax2022-2-10<br/>
+\#SBATCH -p core<br/>
+\#SBATCH -n 4<br/>
+\#SBATCH -t HH:MM:SS<br/>
+\#SBATCH --mem 50GB<br/>
+\#SBATCH -J batch_job<br/>
+\#SBATCH -o batch_job.output<br/> 
+\#SBATCH -e batch_job.output<br/>
+\#SBATCH --mail-user email adress<br/>
+\#SBATCH --mail-type=END,FAIL<br/>
 
 code to be run
-
 
 exit 0
