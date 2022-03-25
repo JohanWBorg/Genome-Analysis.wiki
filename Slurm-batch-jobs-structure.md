@@ -2,9 +2,8 @@
 
 \#SBATCH -A uppmax2022-2-10<br/>
 \#SBATCH -p core<br/>
-\#SBATCH -n 4<br/>
+\#SBATCH -n _number of cores_<br/>
 \#SBATCH -t HH:MM:SS<br/>
-\#SBATCH --mem 50GB<br/>
 \#SBATCH -J batch_job<br/>
 \#SBATCH -o batch_job.output<br/> 
 \#SBATCH -e batch_job.output<br/>
