@@ -76,10 +76,13 @@ As can be seen above some of the software will take quite a lot of time such as 
 * HTSeq
 * DESeq2
 
+18/5 - Project should be finished and handed in 
+
 ***
 
 ### Data types and storage
 
+For this project the data that will be worked on will mainly be that of DNA and RNA sequences. Through this the different files will mainly be of FASTA, FASTQ, sam or gff files. Due to the rather large size of this data and the large size of the files, it could pose an issue when creating a large number of files. During the course of the project it will be important to keep this in mind and not create or keep unnecessary files in order to keep the total size of the files below 32GB.
 
 ***
 
