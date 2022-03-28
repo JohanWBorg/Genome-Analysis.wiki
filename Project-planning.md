@@ -10,18 +10,22 @@ This project is based around the article [Multi-omics Reveals the Lifestyle of t
     * Refine the assembly by comparing different assemblies from different software
     * Identification of other regions of the genome such as promotors, repeats and important, non-coding regions
 
-Through these goals, two main questions will be answered. The first being what does the entire genome of this (strain of) L. ferriphilum look like? The second being how this strain manages to survive in such an acid and heavy metal rich environment? These questions can will be answered by following the above stated goals.
+Through these goals, two main questions will be answered.
+* What does the entire genome of this (strain of) L. ferriphilum look like? 
+* How this bacteria manages to survive in such an acid and heavy metal rich environment? These questions can will be answered by following the above stated goals.
 
 ***
 
 ### Analyses and software
+
+Below follows a description of the main pipeline, in order, and what software will be used.
+
 
 The goals are mainly analyses which need to be performed based on the same genomic, transcriptomic and proteomic data from the research study. The first step to perform is to assemble the entire genome from the PacBio SMRT sequencing data. This will take the reads from PacBio and create and entire genome based on these reads by overlapping them. The specified software, Canu, will also analyze the quality of the sample.
 * Canu - Should take around **11.5** hours given that two cores are allocated for the software
 
 The genome will later need to be assessed based on the quality of the assembly which is also performed with some software. Here are multiple different which can be compared against one another since they are quite fast. These will look at the assembled genome and estimate the quality based on the reads themselves or by comparison to a reference genome. Quest works both with and without a reference genome while MUMmerplot generates an alignment dot plots based around two different aligned genomes which could work if another genome is used.
 * Quast - Should take **less than 15 min** with one allocated core
-* MUMmerplot - Should take **less than 5 min** with one allocated core
 
 After assembly, the genome can be annotated in order to find coding and functional regions. In other words we want to predict some functional elements that is encoded inside of the genome. This can be done using multiple different software as well which will use different methods in order to correctly annotate genomic elements. The two options that are in mind use different methods for this annotation. The first software, Prokka, combines multiple tools into an automated one by combining structural annotation (finding the elements within the sequence) and functional annotation (assigning functions to said structural elements). This can be compared to that of another piece of software called EggNOGmapper which performs functional annotation to already predicted sequences. This is done using already computed ortholog entries.
 * Prokka - Should take less than **5 min** with a single core allocated
@@ -45,15 +49,15 @@ IMAGE DISPLAYING OUTPUT AND INPUTS (need to be added)
 
 ***
 
-###Time frame and checkpoints
+### Time frame and checkpoints
 As can be seen above some of the soft
 
 ***
-###Data types and storage
+### Data types and storage
 
 ***
 
-###Project organization
+### Project organization
 
 For information regarding the organization and the general structure of file handling, see [folder structure](https://github.com/SirJohan/Genome-Analysis/wiki/Folder-structure)
 
