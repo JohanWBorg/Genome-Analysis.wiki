@@ -5,6 +5,7 @@ Here is the general folder structure representing the entire repository. This wi
 Genome-analysis (Project folder)
 
 └───Code
+
     └───1_Genome_assembly
 
     └───2_Genome_annotation
