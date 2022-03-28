@@ -32,6 +32,7 @@ After the genome is created and correctly evaluated, we want to align the RNA da
 
 Lastly, we want to perform a differential expression analysis which will determine how much or less the observed genes are expressed between the two different cultures grown in different environments. In order to perform this, the first step is to count the number of reads relating to a specific position (sequence element) in the genome. HTSeq does exactly this by mapping reads to genomic features
 * HTSeq - Should take around **8 hours**
+
 This is then followed by the actual differential expression analysis which uses the output from HTSeq by counting the number of reads mapped to each gene and determining the differences between two different samples. In our case the continuously grown culture vs the one grown with chalcopyrite. The software DESeq2 will then be used to estimate the variance and differences in the counted reads against the genomic features between the samples and perform statistical analysis between them.
 * DESeq2 - Uncertain timeframe
 
@@ -44,14 +45,15 @@ IMAGE DISPLAYING OUTPUT AND INPUTS (need to be added)
 
 ***
 
-Time frame and checkpoints
+###Time frame and checkpoints
+As can be seen above some of the soft
 
 ***
-Data types and storage
+###Data types and storage
 
 ***
 
-Project organization
+###Project organization
 
 For information regarding the organization and the general structure of file handling, see [folder structure](https://github.com/SirJohan/Genome-Analysis/wiki/Folder-structure)
 
