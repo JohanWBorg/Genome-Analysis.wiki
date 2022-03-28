@@ -1,0 +1,2 @@
+28/3
+> Finished working on the project plan and got more understanding on how the different parts of the project are (and should be) connected. Also gained more understanding for the timeframe of the project
