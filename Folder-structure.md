@@ -28,7 +28,13 @@ Genome-analysis (Project folder)
 
     │raw
 
+        |DNA
+
+        |RNA
+
     │raw trimmmed data
+
+    |reference
 
 └───intermediate
 
