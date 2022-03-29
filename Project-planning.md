@@ -25,7 +25,7 @@ The goals are mainly analyses which need to be performed based on the same genom
 * Canu - Should take around **11.5** hours given that two cores are allocated for the software
 
 **Assembly evaluation**
-The genome will later need to be assessed based on the quality of the assembly which is also performed with some software. Here are multiple different which can be compared against one another since they are quite fast. These will look at the assembled genome and estimate the quality based on the reads themselves or by comparison to a reference genome. Quest works both with and without a reference genome while MUMmerplot generates an alignment dot plots based around two different aligned genomes which could work if another genome is used.
+The genome will later need to be assessed based on the quality of the assembly which is also performed with some software. These will look at the assembled genome and estimate the quality based on the reads themselves or by comparison to a reference genome. Quest works both with and without a reference genome and will be the software used in this project to evaluate the assembly. A reference genome can be used if wanted adn to be compared to but initially a de novo assembly will be performed and hence no reference genome will be used.
 * Quast - Should take **less than 15 min** with one allocated core
 
 **Genome annotation**
