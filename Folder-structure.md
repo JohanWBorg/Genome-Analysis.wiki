@@ -5,36 +5,36 @@ Here is the general folder structure representing the entire repository. This wi
 Genome-analysis (Project folder)
 
 └───Code
-|
+
 |    └───1_Genome_assembly
-|
+
 |    └───2_Genome_annotation
-|
+
 |    └───3_Comparison
-|
+
 |    └───4_Read_trimming
-|
+
 |    └───5_Read_mapping
-|
+
 |    └───6_Read_counting
-|
+
 |    └───7_Diff_expression
-|
+
 └───data
 
-    │README.txt
+|    │README.txt
 
-    │meta
+|    │meta
 
-    │raw
+|    │raw
 
-        |DNA
+|        |DNA
 
-        |RNA
+|        |RNA
 
-    │raw trimmmed data
+|    │raw trimmmed data
 
-    |reference
+|    |reference
 
 └───intermediate
 
@@ -44,12 +44,12 @@ Genome-analysis (Project folder)
 
 └───results
 
-    │README.txt
+|    │README.txt
 
-    │figures
+|    │figures
 
-    │reports
+|    │reports
 
-    │tables
+|    │tables
 
 └───scratch
