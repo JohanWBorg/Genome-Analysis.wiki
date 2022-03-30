@@ -1,6 +1,6 @@
 * [Home](https://github.com/SirJohan/Genome-Analysis/wiki/home)
 * Pipeline
-    *[Canu - Genome assembly](https://github.com/SirJohan/Genome-Analysis/wiki/Canu---Genome-assembly)
+    * [Canu - Genome assembly](https://github.com/SirJohan/Genome-Analysis/wiki/Canu---Genome-assembly)
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
     * [Daily log file](https://github.com/SirJohan/Genome-Analysis/wiki/Daily-log)
