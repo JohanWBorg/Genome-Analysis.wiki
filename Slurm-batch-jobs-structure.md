@@ -1,8 +1,8 @@
 \#!/bin/bash -l
 
 \#SBATCH -A uppmax2022-2-5<br/>
-\#SBATCH -M snowy<\br>
-\#SBATCH -p core<\br>
+\#SBATCH -M snowy<br/>
+\#SBATCH -p core<br/>
 \#SBATCH -n _number of cores_<br/>
 \#SBATCH -t HH:MM:SS<br/>
 \#SBATCH -J batch_job<br/>
