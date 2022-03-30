@@ -1,0 +1,1 @@
+Here information regarding the genome assembly can be found such as scripts and information about the used software, Canu
