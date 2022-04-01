@@ -9,7 +9,7 @@
 \#SBATCH -o batch_job.output<br/> 
 \#SBATCH -e batch_job.output<br/>
 \#SBATCH --mail-user email adress<br/>
-\#SBATCH --mail-type=ALL<br/>
+\#SBATCH --mail-type=END,FAIL<br/>
 
 code to be run
 
