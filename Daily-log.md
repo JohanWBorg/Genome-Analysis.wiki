@@ -7,3 +7,6 @@ Later in the evening the assembly finished after ~3h (which was a lot less than 
 
 1/4
 > Fixed and sent out the RNA preprocessing job using trimmomatic.
+
+5/4
+> Created batch job for and executed quast followed by the same for prokka. This was done for the contigs created by canu in the genome assmebly.
