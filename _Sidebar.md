@@ -1,6 +1,7 @@
 * [Home](https://github.com/SirJohan/Genome-Analysis/wiki/home)
 * Pipeline
     * [Genome assembly](https://github.com/SirJohan/Genome-Analysis/wiki/Genome-assembly)
+    * [Assembly evaluation](https://github.com/SirJohan/Genome-Analysis/wiki/Assembly-evaluation)
     * [RNA preprocessing](https://github.com/SirJohan/Genome-Analysis/wiki/RNA-preprocessing)
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
