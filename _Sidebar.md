@@ -7,6 +7,7 @@
     * [RNA reads quality control](https://github.com/SirJohan/Genome-Analysis/wiki/RNA-reads-quality-control)
     * [RNA preprocessing](https://github.com/SirJohan/Genome-Analysis/wiki/RNA-preprocessing)
     * [Read mapping](https://github.com/SirJohan/Genome-Analysis/wiki/Read-mapping)
+    * [Read counting](https://github.com/SirJohan/Genome-Analysis/wiki/Read-counting)
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
     * [Daily log file](https://github.com/SirJohan/Genome-Analysis/wiki/Daily-log)
