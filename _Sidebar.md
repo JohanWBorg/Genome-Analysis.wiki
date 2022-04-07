@@ -4,6 +4,7 @@
     * [Assembly evaluation](https://github.com/SirJohan/Genome-Analysis/wiki/Assembly-evaluation)
     * [Annotation](https://github.com/SirJohan/Genome-Analysis/wiki/Annotation)
     * [Synteny comparison](https://github.com/SirJohan/Genome-Analysis/wiki/Synteny-comparison)
+    * [RNA reads quality control](https://github.com/SirJohan/Genome-Analysis/wiki/RNA-reads-quality-control)
     * [RNA preprocessing](https://github.com/SirJohan/Genome-Analysis/wiki/RNA-preprocessing)
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
