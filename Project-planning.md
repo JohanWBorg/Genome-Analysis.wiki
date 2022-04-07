@@ -53,7 +53,7 @@ This is then followed by the actual differential expression analysis which uses 
 
 Above is the main order of analysis that will be performed but in addition to this other software can be used for further analysis. 
 
-![image](https://user-images.githubusercontent.com/82644958/160419280-a9061282-1264-45e9-94ce-818895e02178.png)
+![PIPELINE](https://user-images.githubusercontent.com/82644958/162178343-adc17542-122a-4ef0-b43e-c7abc7c55fc9.png)
 
 ***
 
