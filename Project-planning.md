@@ -36,6 +36,10 @@ After assembly, the genome can be annotated in order to find coding and function
 Through the goals, a synteny comparison between sequences will also be needed which can be performed using the local alignment tool BLAST by which the newly generated genome can be aligned and compared to that of already existing genomes for other strains of L. ferriphilum. This is done on a nucleotide level by comparing the sequences of the entire genome against one another.
 * Blastn - Uncertain timeframe
 
+**RNA quality control**
+Before and after the trimming a software for controlling the quality of the samples can and will be used in order to find out if something is wrong in the data or if special measurements need to be taken. This can be done with a software called FastQC which will control the quality of the reads.
+* FastQC
+
 **RNA preprocessing**
 The RNA reads from illumina will need to be trimmed and processed which can be done using trimmomatic which can both trim away adapters as well as check for the quality of the reads in order to remove reads that are not of high enough quality for accurate analysis.
 * Trimmomatic - About **15 min per file** given two allocated cores
