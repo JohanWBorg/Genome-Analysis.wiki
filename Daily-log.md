@@ -9,4 +9,7 @@ Later in the evening the assembly finished after ~3h (which was a lot less than 
 > Fixed and sent out the RNA preprocessing job using trimmomatic.
 
 5/4
-> Created batch job for and executed quast followed by the same for prokka. This was done for the contigs created by canu in the genome assmebly.
+> Created batch job for and executed quast followed by the same for prokka. This was done for the contigs created by canu in the genome assembly.
+
+7/4
+> Updated the figure showing the pipeline in the project plan as well as added information regarding the user of FastQC as a quality control. Also updated the repository by removing some of the folders and only keeping information regarding the scripts and some results. Also started to describe the assembly, evaluation and annotation.
