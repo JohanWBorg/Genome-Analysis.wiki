@@ -20,9 +20,11 @@ These are two different levels of the assembly where contigs consist of overlapp
 
 - _What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?_
 
+If the sequence of a read is thought of as a string then k-mers will be a substring of joined characters in that string. In short, it is a smaller part of the read or sequence. The k stands for the number of characters in that substring, such as a 4-mer for example will have 4 characters in its substring. These can (of course) be of different lengths and shorter or longer k-mers will have advantages and disadvantages. When assembling, one looks at all possible k-mers from different reads and find overlaps through these. With shorter k-mers this directly implies more data to analyze since the longer the k-mer the fewer can exist. So in order to reduce the complexity of the data, it is beneficial to use longer k-mers. The longer k-mers also hold more infromation than the shorter ones since an overlap of 10 bases is more informative than 3. The smaller k-mers will however also increase the chance of having an overlap which is needed in order to assemble (genome) sequence.
 
 - _Some assemblers can include a read-correction step before doing the assembly. What is this step doing?_
 
+This step, which is also included in the canu software, will find overlaps with high errors and try to correct this bases for the later assembly. Some reads can also be trimmed during this step
 
 - _How different do different assemblers perform for the same data?_
 
