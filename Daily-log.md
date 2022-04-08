@@ -13,3 +13,6 @@ Later in the evening the assembly finished after ~3h (which was a lot less than 
 
 7/4
 > Updated the figure showing the pipeline in the project plan as well as added information regarding the user of FastQC as a quality control. Also updated the repository by removing some of the folders and only keeping information regarding the scripts and some results. Also started to describe the assembly, evaluation and annotation in the wiki page by answering the question regarding those analyses.
+
+8/4
+> Worked on the mapping the trimmed RNA reads to the genome created by canu. Sent out the script at about 15 and awaits response but hopefully it works.
