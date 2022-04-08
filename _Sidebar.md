@@ -1,4 +1,7 @@
 * [Home](https://github.com/SirJohan/Genome-Analysis/wiki/home)
+* Project information
+    * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
+    * [Daily log file](https://github.com/SirJohan/Genome-Analysis/wiki/Daily-log)
 * Pipeline
     * [Genome assembly](https://github.com/SirJohan/Genome-Analysis/wiki/Genome-assembly)
     * [Assembly evaluation](https://github.com/SirJohan/Genome-Analysis/wiki/Assembly-evaluation)
@@ -9,9 +12,6 @@
     * [Read mapping](https://github.com/SirJohan/Genome-Analysis/wiki/Read-mapping)
     * [Read counting](https://github.com/SirJohan/Genome-Analysis/wiki/Read-counting)
     * [Diff. expression analysis](https://github.com/SirJohan/Genome-Analysis/wiki/Diff.-expression-analysis)
-* Project information
-    * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
-    * [Daily log file](https://github.com/SirJohan/Genome-Analysis/wiki/Daily-log)
 * Organizational information
     * [Folder structure](https://github.com/SirJohan/Genome-Analysis/wiki/Folder-structure)
     * [Slurm batch jobs schematic](https://github.com/SirJohan/Genome-Analysis/wiki/Slurm-batch-jobs-structure)
