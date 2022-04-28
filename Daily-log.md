@@ -27,4 +27,4 @@ Later in the evening the assembly finished after ~3h (which was a lot less than 
 > Continued with HtSeq and managed to send out a (hopefully) working job after contact with the lab assistants
 
 28/4
-> The HtSeq result was fine and does indeed show the aligned reads per file. Continued work with the differential expression analysis
+> The HtSeq result was fine and does indeed show the aligned reads per file. Continued work with the differential expression analysis but did not manage to fix this in its entirety
