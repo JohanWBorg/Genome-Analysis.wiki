@@ -16,3 +16,12 @@ Later in the evening the assembly finished after ~3h (which was a lot less than 
 
 8/4
 > Worked on the mapping the trimmed RNA reads to the genome created by canu. Sent out the script at about 15 and awaits response but hopefully it works.
+
+19/4
+> Sent out Blast comparison between L.ferriphilum and L.ferrooxidans.
+
+21/4
+> Started to work with the HtSeq software but could not manage to get it working. Will continue next time.
+
+27/4
+> Continued with HtSeq and managed to send out a (hopefully) working job after contact with the lab assistants
