@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/82644958/168055197-af891762-f2ba-475f-ae6c-b6139db8b11d.png)
+
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
 The N50/N90 are corresponding to the length of the smallest contig where, combined with contigs of the same or longer length, will make up at least 50% of the entire genome length. In the case of N90 the percentage is instead 90% (as compared to 50% for N50). The value of N50/N90 can therefor give an indication of the contiguity of the assembly and higher values indicate higher quality since a smaller amount make up a large part of the genome. Different measurements give different indications of the quality and a combined analysis of multiple will give the best view.
