@@ -3,7 +3,7 @@
   <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="400" /> 
 </p>
 
-Here we can see the normalized count of reads for each feature. Positive log fold indicate that the continuous have a higher expression than the mineral and a negative indicate the other way around. Blue dots are significant data points.
+The process is made by analyzing the condition of mineral vs continuous and through this, the log2 fold change is computed as log2(mineral/continuous). This means that a positive value indicates that the feature is expressed more in the **mineral** culture and a negative indicates that the feature is expressed more in the **continuous** culture.
 
 ![plot_counts](https://user-images.githubusercontent.com/82644958/168262970-4f3b16b1-f6c5-4eb3-896d-7eb140944c24.png)
 
