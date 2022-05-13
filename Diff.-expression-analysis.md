@@ -1,6 +1,6 @@
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png" width="500" />
-  <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="500" /> 
+  <img src="https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png" width="450" />
+  <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="450" /> 
 </p>
 
 ![ma_plot](https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png)
