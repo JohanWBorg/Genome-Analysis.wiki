@@ -1,10 +1,12 @@
 Here information regarding the genome assembly can be found such as scripts and information about the used software, Canu
 
 - _What information can you get from the plots and reports given by the assembler (if you get any)?_
+
 Since canu was used for the assembly, there are no plots (although there is an evaluation using mummerplot that can be found [here](https://github.com/SirJohan/Genome-Analysis/wiki/Assembly-evaluation)). However, there is a [report](https://github.com/SirJohan/Genome-Analysis/blob/main/code/1_genome_assembly/canu/assembly_l_ferriphilum_03_30.report) available that is given from the software. In this report we can see the length of the different reads as well as different ranges as well as other more detailed specific information about certain steps such as the trimming of bases.
 
 - _What intermediate steps generate informative output about the assembly?_
 
+The steps that are taken by the software includes first building and sorting the reads in order to try to find overlaps and correcting the read lengths. At a later stage the reads are trimmed which can give information about the quality of the reads. 
 
 - _How many contigs do you expect? How many do you obtain?_
 
