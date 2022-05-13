@@ -1,7 +1,7 @@
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png" width="100" />
-  <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="100" /> 
-  <img src="https://user-images.githubusercontent.com/82644958/168262970-4f3b16b1-f6c5-4eb3-896d-7eb140944c24.png" width="100" />
+  <img src="https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png" width="300" />
+  <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="300" /> 
+  <img src="https://user-images.githubusercontent.com/82644958/168262970-4f3b16b1-f6c5-4eb3-896d-7eb140944c24.png" width="300" />
 </p>
 
 ![ma_plot](https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png)
