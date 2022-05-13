@@ -6,7 +6,7 @@ Since canu was used for the assembly, there are no plots (although there is an e
 
 - _What intermediate steps generate informative output about the assembly?_
 
-The steps that are taken by the software includes first building and sorting the reads in order to try to find overlaps and correcting the read lengths. At a later stage the reads are trimmed which can give information about the quality of the reads. 
+The software work in three main stages. The correction stage by which the files are analyzed and their correct lengths are estimated for passing to the next stage. This stage is called trimming by which the overlaps and reads from the first stage are trimmed to their corrected lengths. In order to perform this, the software try to locate unsupported regions and remove these in the overlaps. The third and final stage will create the best overlap graph based on the trimmed reads and try to identify sequencing errors in the reads before finalizing the contigs.
 
 - _How many contigs do you expect? How many do you obtain?_
 
