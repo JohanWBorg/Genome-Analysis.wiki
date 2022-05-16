@@ -2,7 +2,7 @@
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
     * [Daily log file](https://github.com/SirJohan/Genome-Analysis/wiki/Daily-log)
-* Pipeline
+* Questions for the pipeline
     * [Genome assembly](https://github.com/SirJohan/Genome-Analysis/wiki/Genome-assembly)
     * [Assembly evaluation](https://github.com/SirJohan/Genome-Analysis/wiki/Assembly-evaluation)
     * [Annotation](https://github.com/SirJohan/Genome-Analysis/wiki/Annotation)
