@@ -11,7 +11,7 @@ An assembly of the genome of `Leptospirillum ferriphillum` was performed with th
 
 3. Assembly - This is the last step and here the reads from the trimming phase will be ordered into overlapping contigs and a consensus sequence will be generated.
 
-## Command
+**Command**
 canu -p assembly_l_ferriphilum_03_30 -d OUTPUT_DIRECTORY genomeSize=2.4m -useGrid=FALSE -maxThreads=4 -pacbio INPUT_FILES
 
 Above we can see the command used for the assembly
@@ -26,17 +26,30 @@ Above we can see the command used for the assembly
 When the genome has been assembled it needs to be evaluated. This is not entirely performed within the assembler but rather uses another software. In this project, QUAST (QUality ASsessment Tool) was used. This software will give information about the assembly through a number of metrics. Among others found in the [report](https://github.com/SirJohan/Genome-Analysis/blob/main/code/2_genome_evaluation/quast/report.txt), these are a few of greater importance
 
 * Contigs : 2
-* Contig length : 2562976
+* Contig length : 2562976 (as compared to 2,569,357 as found in the original article)
 * N50 : 2562976
 * GC (%) : 54.22 (as compared to 54.19 as found in the original article)
 
-## Command
+In general, these results are what is expected and they are very similar to that of the original published results.
+
+** Command **
 quast.py -o OUTPUT_DIRECTORY CANU_CONTIG_FILE
 
 # Prokka
+With an evaluated and assembled genome, the next step is to annotate it. This is performed using PROKKA which is an annotation tool used for annotating prokaryotic, archeal and viral genomes (i.e genomes without introns). With this software we can find multiple features of interest by using multiple different softwares in one. In general, prokka first try to find genes inside of the genome and then, these genes are searched for in databases in order to find their function.
 
+* contigs: 2
+* bases: 2583763
+* CDS: 2628
+* CRISPR: 1
+* rRNA: 12
+* tRNA: 52
+* tmRNA: 1
 
-## Command
+As can be seen, the software did find quite a lot of coding sequences of various functions along with a few other features. The main outcome from this software however, is to find the CDS regions which it succeeds at doing. In the original article they found 2,541 total number of genes (by using PROKKA as well) which a similar amount. The differences can come from the genome assembly itself being different, through the use of different parameters and software.
+
+** Command **
+prokka --outdir OUTPUT_DIRECTORY --force CANU_CONTIGS_FILE
 
 # Blastn
 
