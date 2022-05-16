@@ -11,9 +11,32 @@ An assembly of the genome of `Leptospirillum ferriphillum` was performed with th
 
 3. Assembly - This is the last step and here the reads from the trimming phase will be ordered into overlapping contigs and a consensus sequence will be generated.
 
+## Command
+canu -p assembly_l_ferriphilum_03_30 -d OUTPUT_DIRECTORY genomeSize=2.4m -useGrid=FALSE -maxThreads=4 -pacbio INPUT_FILES
+
+Above we can see the command used for the assembly
+* -p gives the name of the assembly
+* -d specifies the output directory of the files created by the software.
+* genomeSize gives the approximate size of the genome. This size was taken from the original article.
+* useGrid is defined as false in order for the software to be able to run as a batch job on uppmax
+* -maxThreads defines the number of cores to be used by the software
+* -pacbio tells the software that the reads found in all input files are from PacBio
+
+# QUAST
+When the genome has been assembled it needs to be evaluated. This is not entirely performed within the assembler but rather uses another software. In this project, QUAST (QUality ASsessment Tool) was used. This software will give information about the assembly through a number of metrics. Among others found in the [report](https://github.com/SirJohan/Genome-Analysis/blob/main/code/2_genome_evaluation/quast/report.txt), these are a few of greater importance
+
+* Contigs : 2
+* Contig length : 2562976
+* N50 : 2562976
+* GC (%) : 54.22 (as compared to 54.19 as found in the original article)
+
+## Command
+quast.py -o OUTPUT_DIRECTORY CANU_CONTIG_FILE
 
 # Prokka
 
+
+## Command
 
 # Blastn
 
