@@ -1,5 +1,5 @@
 * [Home](https://github.com/SirJohan/Genome-Analysis/wiki/home)
-* https://github.com/SirJohan/Genome-Analysis/wiki/Methods-and-results
+* Methods and results 
     * [Methods and results](https://github.com/SirJohan/Genome-Analysis/wiki/Methods-and-results)
 * Project information
     * [Project planning](https://github.com/SirJohan/Genome-Analysis/wiki/Project-planning)
