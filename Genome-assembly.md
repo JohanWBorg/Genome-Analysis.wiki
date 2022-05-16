@@ -30,6 +30,7 @@ This step, which is also included in the canu software, will find overlaps with 
 
 - _How different do different assemblers perform for the same data?_
 
+Different assemblers can perform differently on the same data based around the structure and workflow of the different assemblers.
 
 - _Can you see any other letter apart from AGTC in your assembly? If so, what are those?_
 
