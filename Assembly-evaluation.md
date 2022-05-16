@@ -12,6 +12,8 @@ To see how the assembly compares to that of the reference, mummerplot can be use
 
 Different assemblers have been made as well as assumptions of the quality of the reads in question. Since we do not have first hand access to the reads nor when they where sequenced.
 
+***
+
 The following questions are not relevant for this project
 
 - When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
