@@ -80,6 +80,8 @@ Before starting to process the RNA reads that are used for the differential expr
   <img src="https://user-images.githubusercontent.com/82644958/168801475-8e2d166c-ba71-42c8-872d-681d97594959.png" width="400" />
 </p>
 
+Among other figures, these are two of the more informative ones. To the left, the sequence length distribution is obtained and to the right we can see the general quality for each of the positions in the reads. As can be seen, before trimming we have quite the distinct sequence length distribution with length being within 2 nucleotides from one another. This could probably be exaplained by them coming directly from the Illumina sequencing technology and therefor they are sequenced to a specific length. When looking at the quality report we can see that the further along the sequence, the poorer the quality. This is however rather expected before trimming the sequences where the poorer quality is removed along with adapters and such. If we compare these figures to those after trimming, we can see that the sequence distribution is quite drastically changed. We now have reads ranging from ~40 bp to ~120 bp which could be explained by removing the longer reads with poorer quality. This is also seen in the quality figure where the quality of the bases in the end of a sequence have been drastically increased.
+
 **Command**
 fastqc -t 2 INPUT_FILES -o OUTPUT_DIRECTORY
 
