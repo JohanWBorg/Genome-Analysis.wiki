@@ -51,10 +51,27 @@ As can be seen, the software did find quite a lot of coding sequences of various
 prokka --outdir OUTPUT_DIRECTORY --force CANU_CONTIGS_FILE
 
 # Blastn
+With a finished genome, we can use this to compare the genome of _Leptospirillum ferriphillum_ and other species within the same family. In my case, I compared the genome to that of _Leptospirillum ferrooxidans_ taken from [here](https://www.ncbi.nlm.nih.gov/nuccore/AP012342). After the comparison, the output comparison file was viewed with artemis comparison tool (ACT) which gave rise to the figure seen below.
 
+![act](https://user-images.githubusercontent.com/82644958/168048198-ca16b62d-555b-4cc0-8c8a-79fe221a8207.png)
+
+In this image, we can see _Leptospirillum ferriphillum_ (my assembly) at the top and the genome of _Leptospirillum ferrooxidans_ on the bottom. The blue lines indicate regions that have been inversed while the red lines indicate regions that might have moved around but the orientation remains the same. From the image we can see that a lot of the genome is shared but is has been moved around quite a bit.
+
+**Command**
+blastn -task blastn -query CANU_CONTIG_FILE -subject $l_ferrooxidans -outfmt 6 > $result_folder/comparison.crunch
+
+* -task : decides what kind of comparison to make, in this case blastn for nucleotide comparison.
+* -query : gives the sequence we wish to compare to the subject
+* -subject : gives the "database" we wish to compare the query to, in this case, the other species.
+* -outfmt : decides the output format. Since this would be read by artemis at a later step, I chose 6 which stands for tabular. This gives 12 columns with information regarding each overlap in sequences.
 
 # FastQC
+Before starting to process the RNA reads that are used for the differential expression analysis, we need to analyze the quality of said reads. This was built into the DNA assembler (canu) and was hence not needed. Nevertheless, fastqc is a software that will analyze .fastq files and give out informative metrics about the reads. This is usually done before and after trimming (which is the next step). The fastq files have a well defined structure of with the sequence along with a score for the quality of each of the bases.
 
+
+
+**Command**
+fastqc -t 2 INPUT_FILES -o OUTPUT_DIRECTORY
 
 # Trimmomatic
 
