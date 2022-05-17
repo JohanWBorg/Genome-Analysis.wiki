@@ -86,10 +86,28 @@ Among other figures, these are two of the more informative ones. To the left, th
 fastqc -t 2 INPUT_FILES -o OUTPUT_DIRECTORY
 
 # Trimmomatic
+As explained for the fastqc software, the raw RNA reads are often of suboptimal quality along with having adapters bound to them. Trimmomatic is a software which will remove these reads and make sure that the analysis is performed on reads of higher quality. The program takes in a lot of parameters deciding on how and what kind of bases that are supposed to be removed. The parameters that where used can be seen below and as seen in the figures above, the trimming lead to a more even distribution of sequence lengths as well as a overall high quality for each position in the reads.
 
+**Command**
+trimmomatic PE -phred33 FORWARD_SEQ REVERSE_SEQ
+FORWARD_PAIRED FORWARD_UNPAIRED REVERSE_PAIRED REVERSE_UNPAIRED
+ILLUMINACLIP:ADPATER:2:30:10 SLIDINGWINDOW:4:15 LEADING:3 TRAILING:3 MINLEN:40 MAXINFO:40:0.5
+
+* PE : Tells the software to run in paired end mode
+* -phred33 : Tells which quality encoding to use for the quality values.
+* ILLUMINACLIP : Cuts adapters and other sequences that are specific to illumina. The adapter argument species a fastafile with the adapters that are being used (found internally within trimmomatic). The following numbers are, in order: seed_mismatches which gives the number of accepted mismatches to still be classified as a match. Secondly, palindrome_clip_threshold specifies the accuracy needed for adapter ligated reads for PE palindrome read alignment. Lastly, simple_clip_threshold specifies accuracy needed for a match between an adapter and a read.
 
 # BWA
+After the RNA reads have been trimmed it is time for them to be mapped back onto the assembled genome. This was performed using BWA. Using the genome created by canu along with the paired reads created by trimmomatic, the RNA reads are mapped onto the genome. This is the basis of the differential expression analysis by which the number of reads that are mapped to each feature of the genome is analyzed. At first, a .sam (sequence alignment map) file is created to store this information but these files are rather large so in order to save space, bwa command is piped into a samtools command by which this file is transformed into a .bam file which is the binary version of the same kind of file.
 
+**Command**
+bwa index CANU_GENOME
+bwa mem -t 4 CANU_GENOME FORWARD_PAIRED_READ REVERSE_PAIRED_READ | samtools sort -@ 4 -o OUTPUT_FILE.bam
+
+At first the assembled (reference) genome is indexed following the actual alignment.
+* mem : was used since the reads in question are ~100bp and outperformed the backtrack version of the software.
+* -t / -@ : Gives the number of cores that are to be used by the program
+* -o : Decides the output file
 
 # HtSeq
 
