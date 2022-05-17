@@ -110,6 +110,13 @@ At first the assembled (reference) genome is indexed following the actual alignm
 * -o : Decides the output file
 
 # HtSeq
+HtSeq comes in after we have aligned each read to the genome that was assembled in the beginning. Now we wish to count how many reads that where assigned to each and every feature in the genome. For this we cannot use the standard contig file with the genomic sequence but rather the annotated .gff file along with the previously created bam files. This will give rise to a tabular file with the number of counted reads for each feature for each sample taken. In my case there will be five different samples and a subset of the file can be seen in the figure below.
 
+![image](https://user-images.githubusercontent.com/82644958/168822224-2d1a6879-ec2d-44b6-80bb-d6ca5e0b60d1.png)
+
+**Command**
+htseq-count -r pos -i ID -s no -t CDS  -f bam $bam_files $gff_file > $out
+
+* 
 
 # DeSeq2
