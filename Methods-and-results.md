@@ -68,7 +68,16 @@ blastn -task blastn -query CANU_CONTIG_FILE -subject $l_ferrooxidans -outfmt 6 >
 # FastQC
 Before starting to process the RNA reads that are used for the differential expression analysis, we need to analyze the quality of said reads. This was built into the DNA assembler (canu) and was hence not needed. Nevertheless, fastqc is a software that will analyze .fastq files and give out informative metrics about the reads. This is usually done before and after trimming (which is the next step). The fastq files have a well defined structure of with the sequence along with a score for the quality of each of the bases.
 
-
+### Before trimming
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/82644958/168801041-8419a26c-a296-43d1-adee-7c542373200b.png" width="400" />
+  <img src="https://user-images.githubusercontent.com/82644958/168801203-47052e41-d08b-48ff-b4a5-e6cfcac587a1.png" width="400" />
+</p>
+### After trimming
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/82644958/168801407-4264c041-3c7b-4d01-9a13-0363c31f5e1d.png" width="400" />
+  <img src="https://user-images.githubusercontent.com/82644958/168801475-8e2d166c-ba71-42c8-872d-681d97594959.png" width="400" />
+</p>
 
 **Command**
 fastqc -t 2 INPUT_FILES -o OUTPUT_DIRECTORY
