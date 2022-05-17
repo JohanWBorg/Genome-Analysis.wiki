@@ -115,8 +115,12 @@ HtSeq comes in after we have aligned each read to the genome that was assembled 
 ![image](https://user-images.githubusercontent.com/82644958/168822224-2d1a6879-ec2d-44b6-80bb-d6ca5e0b60d1.png)
 
 **Command**
-htseq-count -r pos -i ID -s no -t CDS  -f bam $bam_files $gff_file > $out
+htseq-count -r pos -i ID -s no -t CDS  -f bam BAM_FILES GFF_FILE > OUTPUT_FILE
 
-* 
+* -r : Gives input on how the bam files are sorted, in this case they where sorted by position
+* -i : Gives the feature ID from the .gff file. The ID was used to uniquely identify these features
+* -s : Whether or not a feature is specific to a strand or not. In this case, if there is a match on any of the strands relating to a specific feature, these will be included.
+* -t : Decides the feature type that will be analyzed. Coding sequences are used since they give rise to these RNA reads and can be compared between the samples.
+* -f : Format of the input data
 
 # DeSeq2
