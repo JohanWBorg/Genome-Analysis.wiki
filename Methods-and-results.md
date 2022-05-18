@@ -124,3 +124,17 @@ htseq-count -r pos -i ID -s no -t CDS  -f bam BAM_FILES GFF_FILE > OUTPUT_FILE
 * -f : Format of the input data
 
 # DeSeq2
+The last step of this workflow is the differential expression analysis which is based around the number of reads that where mapped to the genomic features. This is performed using a software called DeSeq2 which is a module built into R. This package will statistically perform the differential expression analysis based on the counts given from HtSeq and compare the two different cultures of _Leptospirillum ferriphillum_ (one grown continuously and one grown on minerals). The software then compares the expression levels of the cultures as a log2 fold change of log2(minerals/continuous).
+
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/82644958/168262971-9ca5261d-7fdf-49e9-a62b-1e670eb40add.png" width="400" />
+  <img src="https://user-images.githubusercontent.com/82644958/168262963-be96de7e-0fec-4cc3-b1e7-0810f62532d2.png" width="400" /> 
+</p>
+
+The resulting figures can be seen above. On the X-axis we can see the mean number of reads that where mapped to the corresponding feature. On the Y-axis we can see the log2 fold change and as indicated, this is on the form log2(mineral/continuous). This means that a positive value indicates that the feature is expressed more in the **mineral** culture and a negative indicates that the feature is expressed more in the **continuous** culture. The blue spots indicate that the data point is statistically significant in that the p-value for that specific point is less than 0.01. Grey points indicate that the p-value is higher than 0.01. The difference between the left and right figure is that the right figure shows a log fold shrinkage by which the lower counted genes have been reduced since genes with a lower expression can have a higher relative log fold change.
+
+However, as can be seen in the images, we can conclude that there most certainly is a statistically significant difference between the two cultures regarding how much certain genes are expressed. Therefore we can conclude that the bacteria is reacting to its environment. Nevertheless, without further analysis, we do not know which these genes are and what kind of effect the different expression levels has one the bacteria itself. Along with this, since the cultures are normalized to themselves (rather than to a control group) we cannot know if the mineral-grown culture has increased expression of a gene or if the continuously grown culture has decreased its expression. This is due to the change being relative to one another. What is certain however, is the fact that the cultures are expressing themselves differently and that this difference is statistically significant.
+
+![plot_counts](https://user-images.githubusercontent.com/82644958/168262970-4f3b16b1-f6c5-4eb3-896d-7eb140944c24.png)
+
+In the last image we can see an example of one of the features with the lowest available p-value. As can be seen, this specific feature has a rather high count for the mineral group but a low value for the continuously grown culture. A similar figure could be made for every single data point in the two figures above.
