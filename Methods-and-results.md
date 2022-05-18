@@ -138,3 +138,5 @@ However, as can be seen in the images, we can conclude that there most certainly
 ![plot_counts](https://user-images.githubusercontent.com/82644958/168262970-4f3b16b1-f6c5-4eb3-896d-7eb140944c24.png)
 
 In the last image we can see an example of one of the features with the lowest available p-value. As can be seen, this specific feature has a rather high count for the mineral group but a low value for the continuously grown culture. A similar figure could be made for every single data point in the two figures above.
+
+
