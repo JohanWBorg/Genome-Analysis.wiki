@@ -37,6 +37,8 @@ quast.py -o OUTPUT_DIRECTORY CANU_CONTIG_FILE
 ## Mummer / mummerplot
 In order to compare the genome to that of the reference genome (the one found in the original article) mummerplot was used. This gave rise to the figure seen below where the X-axis represent the positions on the reference genome and the Y-axis represent the positions in my assembled genome. A pure linear line would indicate that the genome is identical and we can see that this is almost the case here. Although we would like the see a line from the bottom left to the top right, having a line from the top left to the bottom right simply means that the alignment has been between a forward and reversed strand. The cut in the blue line comes from the way prokaryotic DNA is defined. Since it is circular, the genome does not have a strictly defined starting point and if I where to shift the starting point somewhat, the alignment would instead be an unbroken blue line.
 
+![image](https://user-images.githubusercontent.com/82644958/168055197-af891762-f2ba-475f-ae6c-b6139db8b11d.png)
+
 # Prokka
 With an evaluated and assembled genome, the next step is to annotate it. This is performed using PROKKA which is an annotation tool used for annotating prokaryotic, archeal and viral genomes (i.e genomes without introns). With this software we can find multiple features of interest by using multiple different softwares in one. In general, prokka first try to find genes inside of the genome and then, these genes are searched for in databases in order to find their function.
 
