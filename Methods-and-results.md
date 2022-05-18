@@ -29,7 +29,7 @@ When the genome has been assembled it needs to be evaluated. This is not entirel
 * N50 : 2562976
 * GC (%) : 54.22 (as compared to 54.19 as found in the original article)
 
-In general, these results are what is expected and they are very similar to that of the original published results.
+In general, these results are what is expected and they are very similar to that of the original published results. However, worth noting is that I, as well as the original article found 2 contigs even though only 1 is expected. As stated in the article, they believe that a virus of some sort have gotten mixed up with the sample due to the small size of that contig (20787bp).
 
 **Command**
 quast.py -o OUTPUT_DIRECTORY CANU_CONTIG_FILE
@@ -139,4 +139,13 @@ However, as can be seen in the images, we can conclude that there most certainly
 
 In the last image we can see an example of one of the features with the lowest available p-value. As can be seen, this specific feature has a rather high count for the mineral group but a low value for the continuously grown culture. A similar figure could be made for every single data point in the two figures above.
 
+# Result and conclusion
+in conclusion the entire pipeline works as expected and initial goals have been met. A de novo fully annotated genome of _Leptospirillum ferriphillum_ has been created and its quality metrics show similar values to that of the original published article. After the genome had been assembled a synteny comparison was made, comparing the genome to that of _Leptospirillum ferrooxidans_ which showed a high level of similarity as can be seen above. The RNA reads were also quality controlled and trimmed as well as mapped onto the newly created genome and each step along the way showed promising results. The following differential expression analysis showed, as presumed, that the differently grown cultures did in fact also have a significantly different expression pattern of the identified features.
+
+
+The two main questions that were stated in the project plan can hence be answered.
+* What does the entire genome of this (strain of) L. ferriphilum look like?
+The entire genome was created as well as annotated and can be found [here](https://github.com/SirJohan/Genome-Analysis/blob/main/code/3_genome_annotation/prokka/PROKKA_04052022.gff) but it is too large to view here in github.
+* How this bacteria manages to survive in such an acid and heavy metal rich environment? These questions can will be answered by following the above stated goals.
+How _exactly_ the bacteria manages to survive in this kind of environment is not fully understood from this project. This would require further analysis. However, we can conclude that the species does have the adaptability within its genome to change the expression level of certain genes (increase or decrease) in order to adapt and thrive.
 
