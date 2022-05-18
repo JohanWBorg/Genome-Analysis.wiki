@@ -145,7 +145,9 @@ in conclusion the entire pipeline works as expected and initial goals have been 
 
 The two main questions that were stated in the project plan can hence be answered.
 * What does the entire genome of this (strain of) L. ferriphilum look like?
+
 The entire genome was created as well as annotated and can be found [here](https://github.com/SirJohan/Genome-Analysis/blob/main/code/3_genome_annotation/prokka/PROKKA_04052022.gff) but it is too large to view here in github.
 * How this bacteria manages to survive in such an acid and heavy metal rich environment? These questions can will be answered by following the above stated goals.
+
 How _exactly_ the bacteria manages to survive in this kind of environment is not fully understood from this project. This would require further analysis. However, we can conclude that the species does have the adaptability within its genome to change the expression level of certain genes (increase or decrease) in order to adapt and thrive.
 
