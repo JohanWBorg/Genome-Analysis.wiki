@@ -35,21 +35,3 @@ Genome-analysis (Project folder)
     │raw trimmmed data
 
     |reference
-
-└───intermediate
-
-└───logs
-
-└───notebooks
-
-└───results
-
-    │README.txt
-
-    │figures
-
-    │reports
-
-    │tables
-
-└───scratch
