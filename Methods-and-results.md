@@ -39,6 +39,14 @@ In order to compare the genome to that of the reference genome (the one found in
 
 ![image](https://user-images.githubusercontent.com/82644958/168055197-af891762-f2ba-475f-ae6c-b6139db8b11d.png)
 
+**Command**
+
+mummer -mum -b -c $reference $genome > ref_match.mums
+
+mummerplot --prefix=ref_match ref_match.mums
+
+gnuplot ref_match.mums
+
 # Prokka
 With an evaluated and assembled genome, the next step is to annotate it. This is performed using PROKKA which is an annotation tool used for annotating prokaryotic, archeal and viral genomes (i.e genomes without introns). With this software we can find multiple features of interest by using multiple different softwares in one. In general, prokka first try to find genes inside of the genome and then, these genes are searched for in databases in order to find their function.
 
